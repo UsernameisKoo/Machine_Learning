@@ -1,0 +1,16 @@
+# Install a CUDA-compatible PyTorch build for your GPU environment.
+torch
+transformers
+safetensors
+huggingface_hub
+accelerate
+sentencepiece
+numpy
+pandas
+scikit-learn
+rouge-score
+bert-score
+matplotlib
+tqdm
+ipython
+jupyter
