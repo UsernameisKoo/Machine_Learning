@@ -1,0 +1,28 @@
+# Training outputs and checkpoints
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local model caches
+.cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
